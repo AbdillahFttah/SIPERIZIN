@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "147893338052",
+    "project_id": "siperizin",
+    "storage_bucket": "siperizin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:147893338052:android:9cf66db560f0683c2dee91",
+        "android_client_info": {
+          "package_name": "com.example.siperizin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrYD8sgKe7qHq3XXcfRmeL0CwMLzG3Zr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
